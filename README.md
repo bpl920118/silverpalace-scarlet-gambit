@@ -5,7 +5,6 @@
 ## 專案目標
 
 - 以系統化實戰迭代方式完成紅薔薇 I–VIII（後續擴充阿芙、勞倫），沉澱出**穩定大勝**的高難度策略邏輯與結構化數據集。
-- 提供給開源專案 [Gloaming02/silverpalace-auto](https://github.com/Gloaming02/silverpalace-auto)（目前支援前三個難度）實作 IV–VIII 高難度模組，並支援繁體中文介面。
 
 ## 核心原則
 
