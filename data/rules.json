@@ -1,0 +1,43 @@
+{
+  "version": "0.1.0",
+  "updated_at": "2026-12-17",
+  "mechanics": {
+    "hand_size": 8,
+    "max_cards_per_play": 5,
+    "discards_per_round": 5,
+    "plays_per_round": null,
+    "deck_size": 52,
+    "discard_returns_to_deck": null,
+    "card_chip_values": {
+      "A": 11,
+      "K": 10,
+      "Q": 10,
+      "J": 10,
+      "verified": false
+    },
+    "informant_max_slots": 5,
+    "trigger_order": "left_to_right",
+    "verified": false
+  },
+  "base_hands_lv1": {
+    "同花順": { "chips": 100, "mult": 10, "verified": false },
+    "四條": { "chips": 80, "mult": 8, "verified": false },
+    "葫蘆": { "chips": 60, "mult": 6, "verified": false },
+    "同花": { "chips": 50, "mult": 6, "verified": false },
+    "順子": { "chips": 40, "mult": 4, "verified": false },
+    "三條": { "chips": 40, "mult": 3, "verified": false },
+    "兩對": { "chips": 40, "mult": 2, "verified": false },
+    "一對": { "chips": 30, "mult": 2, "verified": false },
+    "高牌": { "chips": 10, "mult": 1, "verified": false }
+  },
+  "halls": {
+    "紅薔薇 I": { "rounds": null, "room_effects": null },
+    "紅薔薇 II": { "rounds": 8, "room_effects": null },
+    "紅薔薇 III": { "rounds": 10, "room_effects": null },
+    "紅薔薇 IV": { "rounds": 12, "room_effects": null },
+    "紅薔薇 V": { "rounds": 12, "room_effects": null },
+    "紅薔薇 VI": { "rounds": null, "room_effects": null },
+    "紅薔薇 VII": { "rounds": null, "room_effects": null },
+    "紅薔薇 VIII": { "rounds": null, "room_effects": null }
+  }
+}

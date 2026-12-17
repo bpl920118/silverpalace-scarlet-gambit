@@ -1,0 +1,44 @@
+{
+  "version": "0.1.0",
+  "updated_at": "2026-12-17",
+  "notes": "價格單位為內幕情報；null 表示尚未實打核對，待實測補齊。",
+  "informants": [
+    { "name": "血薔之冠", "price": 5, "effect_type": "add_mult", "effect_text": "薔薇花色計分牌 +3 倍率", "verified": true },
+    { "name": "加冕", "price": 8, "effect_type": "mul_mult", "effect_text": "K／Q 計分 ×2（乘算放右側）", "verified": true },
+    { "name": "窮途之冠", "price": 5, "effect_type": "add_mult", "effect_text": "剩餘棄牌 ≥2 時 +15 倍率", "verified": true },
+    { "name": "流淌之冠", "price": 4, "effect_type": "add_mult", "effect_text": "順子 +12 倍率（觸發細節待核）", "verified": false },
+    { "name": "同謀", "price": 4, "effect_type": "add_mult", "effect_text": "每位情報員 +3 倍率（滿編 5 人 +15）", "verified": true },
+    { "name": "偶合之冠", "price": 4, "effect_type": "add_mult", "effect_text": "偶數計分牌 +4 倍率", "verified": true },
+    { "name": "霜雪之冠", "price": 5, "effect_type": "add_mult", "effect_text": "星星花色計分牌 +3 倍率", "verified": true },
+    { "name": "相衝突集", "price": 3, "effect_type": "add_chips", "effect_text": "至少 2 種點數時 +60 籌碼", "verified": true },
+    { "name": "雙子之冠", "price": 6, "effect_type": "add_mult", "effect_text": "成對 +8 倍率", "verified": true },
+    { "name": "奇巧", "price": null, "effect_type": null, "effect_text": null, "verified": false },
+    { "name": "順與從", "price": null, "effect_type": "mul_mult", "effect_text": "順子 ×3（完整條件與價格待補）", "verified": false },
+    { "name": "挑剔", "price": null, "effect_type": null, "effect_text": null, "verified": false },
+    { "name": "特權", "price": null, "effect_type": null, "effect_text": null, "verified": false },
+    { "name": "銜尾", "price": null, "effect_type": null, "effect_text": null, "verified": false },
+    { "name": "棄子", "price": null, "effect_type": null, "effect_text": null, "verified": false },
+    { "name": "穩定結構", "price": null, "effect_type": null, "effect_text": null, "verified": false },
+    { "name": "二進", "price": null, "effect_type": null, "effect_text": null, "verified": false },
+    { "name": "孿生", "price": null, "effect_type": null, "effect_text": null, "verified": false },
+    { "name": "最後一戰", "price": 9, "effect_type": null, "effect_text": null, "verified": false },
+    { "name": "孤行", "price": 8, "effect_type": null, "effect_text": null, "verified": false }
+  ],
+  "lagers": [
+    { "name": "煙熏拉格", "price": 3, "target_hand": "葫蘆（三二互證）", "known_levels": { "2": "85x9" }, "verified": true },
+    { "name": "雙料拉格", "price": 3, "target_hand": "兩對（雙發）", "known_levels": { "3": "80x6" }, "verified": true },
+    { "name": "同心拉格", "price": 3, "target_hand": "同花（同族）", "known_levels": { "2": "65x9" }, "verified": true },
+    { "name": "五月拉格", "price": 3, "target_hand": "順子", "known_levels": { "3": "100x10" }, "verified": true },
+    { "name": "琥珀拉格", "price": 3, "target_hand": "一對（成對）", "known_levels": {}, "verified": false },
+    { "name": "三花拉格", "price": 3, "target_hand": null, "known_levels": {}, "verified": false },
+    { "name": "完美拉格", "price": 3, "target_hand": null, "known_levels": {}, "verified": false }
+  ],
+  "seals": [
+    { "name": "取悅（Delight）", "price": null, "effect_text": "×1.5 乘算", "verified": false },
+    { "name": "熄跡印章", "price": 3, "effect_text": "持有 ×1.5（觸發細節待補）", "verified": false },
+    { "name": "生息印章", "price": null, "effect_text": null, "verified": false }
+  ],
+  "consumables": [
+    { "name": "溢流", "price": null, "effect_text": "情報翻倍（實測 15→30）", "verified": false }
+  ]
+}

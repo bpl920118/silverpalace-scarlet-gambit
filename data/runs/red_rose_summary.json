@@ -1,0 +1,71 @@
+{
+  "character": "紅薔薇",
+  "updated_at": "2026-12-17",
+  "runs": [
+    {
+      "hall": "紅薔薇 I",
+      "attempt": 1,
+      "result": "通關",
+      "final_round": null,
+      "final_score": null,
+      "final_target": null,
+      "margin_pct": null,
+      "strategy_version": "v1"
+    },
+    {
+      "hall": "紅薔薇 II",
+      "attempt": 1,
+      "result": "通關",
+      "final_round": 8,
+      "final_score": null,
+      "final_target": 4500,
+      "max_single_hand": 14859,
+      "margin_pct": null,
+      "strategy_version": "v1"
+    },
+    {
+      "hall": "紅薔薇 III",
+      "attempt": 1,
+      "result": "通關",
+      "final_round": 10,
+      "final_score": null,
+      "final_target": null,
+      "margin_pct": null,
+      "strategy_version": "v1"
+    },
+    {
+      "hall": "紅薔薇 IV",
+      "attempt": 1,
+      "result": "失敗",
+      "final_round": 12,
+      "final_score": 7416,
+      "final_target": 14000,
+      "margin_pct": -47.0,
+      "strategy_version": "v1",
+      "notes": "同花單線崩盤，R12 棄牌提前耗盡"
+    },
+    {
+      "hall": "紅薔薇 IV",
+      "attempt": 2,
+      "result": "通關",
+      "final_round": 12,
+      "final_score": 14260,
+      "final_target": 14000,
+      "margin_pct": 1.9,
+      "strategy_version": "v2",
+      "notes": "雙線救回，但貼線未達 +30% 驗收標準"
+    },
+    {
+      "hall": "紅薔薇 V",
+      "attempt": 1,
+      "result": "失敗",
+      "final_round": 11,
+      "final_score": 10689,
+      "final_target": 12000,
+      "max_single_hand": 17880,
+      "margin_pct": -10.9,
+      "strategy_version": "v2",
+      "notes": "天花板足夠，下限不足小敗"
+    }
+  ]
+}

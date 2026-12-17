@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ScarletGambitClickLog",
+  "description": "《白銀之城》紅藤秘弈點擊級決策紀錄（v3.1）",
+  "type": "object",
+  "required": [
+    "timestamp",
+    "hall",
+    "round",
+    "phase",
+    "action",
+    "decision_quality"
+  ],
+  "properties": {
+    "timestamp": {
+      "type": ["string", "null"],
+      "format": "date-time",
+      "description": "ISO 8601 時間戳（含時區）"
+    },
+    "hall": {
+      "type": "string",
+      "description": "廳別，例如：紅薔薇 V"
+    },
+    "round": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "phase": {
+      "type": "string",
+      "enum": ["play", "discard", "shop", "reorder", "seal", "settlement", "ui"]
+    },
+    "hand_before": {
+      "type": ["array", "null"],
+      "description": "點擊前手牌 8 張（點數、花色、位置 1-8）",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pos": { "type": "integer" },
+          "rank": { "type": "string" },
+          "suit": { "type": "string" }
+        }
+      }
+    },
+    "target": { "type": ["integer", "null"] },
+    "score_before": { "type": ["integer", "null"] },
+    "plays_left": { "type": ["integer", "null"] },
+    "discards_left": { "type": ["integer", "null"] },
+    "intel_before": { "type": ["integer", "null"] },
+    "informants": {
+      "type": ["array", "null"],
+      "description": "當前持有情報員清單，嚴格依左到右觸發順序排列",
+      "items": { "type": "string" }
+    },
+    "lager_levels": {
+      "type": ["object", "null"],
+      "additionalProperties": { "type": "integer" }
+    },
+    "shop_all_items": {
+      "type": ["array", "null"],
+      "description": "商店階段必填：當次上架全部商品（包含未購買者）",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "price": { "type": ["integer", "null"] },
+          "bought": { "type": "boolean" },
+          "reason": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "action": { "type": "string" },
+    "alternatives": {
+      "type": ["array", "null"],
+      "items": { "type": "string" }
+    },
+    "reason": { "type": ["string", "null"] },
+    "rejected_reason": { "type": ["string", "null"] },
+    "state_after": { "type": ["object", "null"] },
+    "result": {
+      "type": ["object", "null"],
+      "description": "出牌結算拆解（籌碼、倍率、各情報員實際貢獻）",
+      "properties": {
+        "hand_type": { "type": ["string", "null"] },
+        "cards": { "type": ["array", "null"], "items": { "type": "string" } },
+        "base_chips": { "type": ["number", "null"] },
+        "base_mult": { "type": ["number", "null"] },
+        "trigger_contributions": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "properties": {
+              "informant": { "type": "string" },
+              "triggered": { "type": "boolean" },
+              "chips_delta": { "type": ["number", "null"] },
+              "mult_delta": { "type": ["number", "null"] },
+              "mult_factor": { "type": ["number", "null"] }
+            }
+          }
+        },
+        "score": { "type": ["integer", "null"] },
+        "outcome": { "type": ["string", "null"] }
+      }
+    },
+    "decision_quality": {
+      "type": "string",
+      "enum": ["正確", "待檢討", "錯誤", "UI"]
+    },
+    "ledger_diff": {
+      "type": ["integer", "null"],
+      "description": "情報並行帳本校準差額，正常應為 0"
+    },
+    "anomaly": {
+      "type": ["string", "null"],
+      "description": "若帳本差額非 0 或畫面異常，填寫說明"
+    },
+    "screenshot": { "type": ["string", "null"] },
+    "human_annotation": { "type": ["string", "null"] }
+  }
+}
