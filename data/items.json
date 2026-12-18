@@ -69,7 +69,9 @@
       "name": "奇巧之冠",
       "price": 6,
       "effect": "奇數傳聞（A、9、7、5、3）計分時+31傳聞",
-      "note": "VI 實測 6 費"
+      "note": "VI 實測 6 費",
+      "needs_verification": true,
+      "verify_note": "衝突待實機核對：12:22 抄錄記「每張奇數點數 +2 可信度（4費）」，13:19 與 silverpalace-auto 記「奇數傳聞（A、9、7、5、3）+31 傳聞（4費）」"
     },
     {
       "name": "奇數至上",
