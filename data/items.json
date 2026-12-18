@@ -22,7 +22,9 @@
     {
       "name": "加冕",
       "price": 8,
-      "effect": "K/Q計分x2，乘算放右側"
+      "effect": "K/Q計分x2，乘算放右側",
+      "needs_verification": true,
+      "verify_note": "待實機核對：搭配重觸發（奇數/偶數至上/安可）時是否逐張結算"
     },
     {
       "name": "窮途之冠",
@@ -111,17 +113,23 @@
     {
       "name": "雙子之冠",
       "price": 6,
-      "effect": "成對+8可信度"
+      "effect": "成對+8可信度",
+      "needs_verification": true,
+      "verify_note": "待實機核對：三方／三二互證是否吃「包含成對」"
     },
     {
       "name": "二進之冠",
       "price": null,
-      "effect": "成對+15可信度"
+      "effect": "成對+15可信度",
+      "needs_verification": true,
+      "verify_note": "待實機核對：是否限「剛好 2 張計分牌」才觸發（雙發 4 張是否不觸發）"
     },
     {
       "name": "孿生之冠",
       "price": 3,
-      "effect": "雙發+50傳聞"
+      "effect": "雙發+50傳聞",
+      "needs_verification": true,
+      "verify_note": "待實機核對：是否為「包含成對類型 +50 傳聞」而非僅限雙發"
     },
     {
       "name": "跳躍",
@@ -180,7 +188,9 @@
     {
       "name": "穩定結構",
       "price": null,
-      "effect": "恰2張不計分牌+10可信度"
+      "effect": "恰2張不計分牌+10可信度",
+      "needs_verification": true,
+      "verify_note": "缺價格或效果原文，待實機補齊"
     },
     {
       "name": "最後一戰",
@@ -196,7 +206,9 @@
     {
       "name": "威懾",
       "price": 5,
-      "effect": null
+      "effect": null,
+      "needs_verification": true,
+      "verify_note": "缺價格或效果原文，待實機補齊"
     },
     {
       "name": "節儉",
@@ -213,19 +225,25 @@
       "name": "苦修",
       "price": 8,
       "fate": true,
-      "effect": null
+      "effect": null,
+      "needs_verification": true,
+      "verify_note": "缺價格或效果原文，待實機補齊"
     },
     {
       "name": "輻射",
       "price": 6,
       "fate": true,
-      "effect": null
+      "effect": null,
+      "needs_verification": true,
+      "verify_note": "待實機核對原文與價格（參考：打出所有牌皆計分）"
     },
     {
       "name": "同盟",
       "price": 7,
       "rarity": "罕見",
-      "effect": null
+      "effect": null,
+      "needs_verification": true,
+      "verify_note": "待實機核對原文與價格（參考：月牙=薔薇、雪花=羽毛）"
     },
     {
       "name": "火漆收藏家",
@@ -271,19 +289,23 @@
     },
     {
       "name": "全成就者",
-      "price": 13,
-      "effect": "印記類型 x0.3（待核對）",
-      "note": "VI 實測 8 費（13 費為帶詞條/漲價版）"
+      "price": 8,
+      "effect": "牌組每有一種印記傳聞x0.3，目前x1",
+      "note": "VI/VII 實測 8 費（13 費為帶詞條/漲價版）"
     },
     {
       "name": "高等教育",
       "price": 7,
-      "effect": null
+      "effect": null,
+      "needs_verification": true,
+      "verify_note": "缺價格或效果原文，待實機補齊"
     },
     {
       "name": "投機者",
       "price": 8,
-      "effect": null
+      "effect": null,
+      "needs_verification": true,
+      "verify_note": "缺價格或效果原文，待實機補齊"
     },
     {
       "name": "飽和集",
