@@ -1,1 +1,184 @@
-{"base_rules":{"card_chips":{"A":11,"J":10,"K":10,"Q":10,"note":"由結算拆解推得，待正式核對"},"deck_size":52,"discard_returns_to_deck":null,"discards_VII_VIII":3,"discards_per_round":4,"hand_limit":8,"hand_limit_with_privilege":9,"informant_limit":5,"informant_limit_with_odd_supreme":6,"plays_per_round":4,"suits":["薔薇","孔雀/羽毛","星星/雪花","月亮/月牙"]},"hand_types_lv1":{"三二互證(葫蘆)":"60x6","三方(三條)":"TBD","同族(同花)":"50x6","四家族(四條)":"80x8","成對":"30x2","散逸(高牌)":"10x1","族中秘聞":"100x10","連環(順子)":"40x4","雙發(兩對)":"40x2"},"other_opponents":[{"effect":"每回合首次出牌後獲得1次棄牌次數","name":"阿芙","unlock":"完成紅薔薇難度V"},{"effect":"每回合開始手牌上限+1","name":"勞倫","unlock":"知名度4級且完成紅薔薇難度V"}],"red_rose_rooms":[{"difficulty":"I","effect":null,"rounds":null},{"difficulty":"II","effect":null,"name":"公共休息室","rounds":8},{"difficulty":"III","effect":null,"rounds":10},{"difficulty":"IV","effect":"戰勝窺秘者後獲得的秘密線索-1","name":"窺秘者沙龍","rounds":12},{"difficulty":"V","effect":null,"name":"圓桌小廳","rounds":12},{"difficulty":"VI","effect":"宿命知情者無法賣出/摧毀、情報價格提高、秘密線索-1","name":"絲絨耳室","rounds":12},{"difficulty":"VII","discards":3,"effect":null,"name":"燭照之台","rounds":14},{"difficulty":"VIII","discards":3,"effect":null,"name":"紅藤深處","rounds":14,"target_curve":{"R10":10000,"R11":15000,"R12":20000,"R13":25000,"R14":null,"R4":1500,"R5":2250,"R6":3000,"R7":4000,"R8":6000,"R9":8000}}],"version":"2026-12-18"}
+{
+  "version": "2026-12-18-v4",
+  "base_rules": {
+    "card_chips": {
+      "A": 11,
+      "J": 10,
+      "Q": 10,
+      "K": 10,
+      "verified": true,
+      "proof": "已由 IV R1(雙發99+22=124, JJ+66=144)、R2(同族AKQ105x2=1152)、R3(同族KJ986x2=1116)、R4(雙發AA33=136) 實機八手零誤差反推證明；不計分踢腳牌不計傳聞。"
+    },
+    "deck_size": "dynamic: starts 52, copy/delete/convert change total (observed 42/50, duplicate F10)",
+    "discard_returns_to_deck": null,
+    "discards_per_round": 4,
+    "discards_VII_VIII": 3,
+    "hand_limit": 8,
+    "hand_limit_with_privilege": 9,
+    "informant_limit": 5,
+    "informant_limit_with_odd_supreme": 6,
+    "plays_per_round": 4,
+    "suits": [
+      "薔薇",
+      "羽毛",
+      "雪花",
+      "月牙"
+    ],
+    "card_notation": "rank+suit code e.g. AR KF 10S 9M; shorthand without suit invalid for scorer"
+  },
+  "suits": {
+    "R": "薔薇",
+    "F": "羽毛",
+    "S": "雪花",
+    "M": "月牙"
+  },
+  "hand_types_lv1": {
+    "散逸(高牌)": "10x1",
+    "成對": "30x2",
+    "雙發(兩對)": "40x2",
+    "三方(三條)": "TBD",
+    "連環(順子)": "40x4",
+    "同族(同花)": "50x6",
+    "三二互證(葫蘆)": "60x6",
+    "四家族(四條)": "80x8",
+    "族中秘聞": "100x10"
+  },
+  "hand_types_notes": {
+    "三方(三條)": "10:27 實機商店見三花拉格 +20/+2，搭配 Lv2=60x5 反推 Lv1=40x3，但與舊記 +25/+3 衝突，留待 Lv1 畫面核對。",
+    "雙發(兩對)": "IV R1 兩手零誤差證明 Lv1=40x2；10:07 紀錄曾見 50x2 疑為場上詞條或誤讀。"
+  },
+  "economy": {
+    "starting_info_base": 5,
+    "red_rose_bonus": 10,
+    "starting_info": 15,
+    "income_formula_iv": "勝利基礎3（IV 秘密線索-1 後）+ 剩餘出牌數（R1 額外 +3）；實測 IV R2-R12 穩定 4-6/回合",
+    "income_per_round": "4-8 (依廳別 -1 與剩餘出牌數)",
+    "reroll_cost_start": 4,
+    "reroll_cost_step": "+1 per reroll in same shop (observed 4->5)",
+    "interest": "實機 IV 全程未觸發利息（情報無法累積或機制未啟用）"
+  },
+  "stability_metric": {
+    "primary": [
+      "plays_used",
+      "plays_left",
+      "avg_score_to_target_ratio"
+    ],
+    "note": "超分即結算造成 margin 天然截斷；剩手 >=1 為健康，剩手 0 且 margin <10% 為下限破口。"
+  },
+  "other_opponents": [
+    {
+      "name": "阿芙",
+      "effect": "每回合首次出牌後獲得1次棄牌次數",
+      "unlock": "完成紅薔薇難度V"
+    },
+    {
+      "name": "勞倫",
+      "effect": "每回合開始手牌上限+1",
+      "unlock": "知名度4級且完成紅薔薇難度V"
+    }
+  ],
+  "red_rose_rooms": [
+    {
+      "difficulty": "I",
+      "effect": null,
+      "rounds": 6,
+      "target_curve": {
+        "R1": 120,
+        "R2": 225,
+        "R3": 300,
+        "R4": 1000,
+        "R5": 1500,
+        "R6": 2000
+      }
+    },
+    {
+      "difficulty": "II",
+      "name": "公共休息室",
+      "effect": null,
+      "rounds": 8,
+      "target_curve": {
+        "R1": 150,
+        "R8": 4500
+      }
+    },
+    {
+      "difficulty": "III",
+      "name": "靜默走廊",
+      "effect": null,
+      "rounds": 10,
+      "target_curve": {
+        "R7": 3000,
+        "R8": 4500,
+        "R9": 6000,
+        "R10": 7000
+      }
+    },
+    {
+      "difficulty": "IV",
+      "name": "窺秘者沙龍",
+      "effect": "紅藤盡頭（每兩回合比最大點數傳聞，勝者 +1 出牌）、戰勝窺秘者後獲得的秘密線索-1",
+      "rounds": 12,
+      "target_curve": {
+        "R1": 150,
+        "R2": 225,
+        "R3": 300,
+        "R4": 1000,
+        "R5": 1500,
+        "R6": 2000,
+        "R7": 3000,
+        "R8": 4500,
+        "R9": 6000,
+        "R10": 7000,
+        "R11": 10500,
+        "R12": 14000
+      }
+    },
+    {
+      "difficulty": "V",
+      "name": "圓桌小廳",
+      "effect": null,
+      "rounds": 12,
+      "target_curve": {
+        "R9": 7000,
+        "R11": 12000,
+        "R12": 16000
+      }
+    },
+    {
+      "difficulty": "VI",
+      "name": "絲絨耳室",
+      "effect": "宿命知情者無法賣出/摧毀、情報價格提高、秘密線索-1",
+      "rounds": 12
+    },
+    {
+      "difficulty": "VII",
+      "name": "燭照之台",
+      "discards": 3,
+      "effect": null,
+      "rounds": 14
+    },
+    {
+      "difficulty": "VIII",
+      "name": "紅藤深處",
+      "discards": 3,
+      "effect": "紅藤盡頭（每兩回合比最大點數傳聞，勝者 +1 出牌）、秘密線索-1、詛咒之種（首場 3 回合內未完成對手 +50000）、價格調整 0%",
+      "rounds": 14,
+      "target_curve": {
+        "R1": 150,
+        "R2": 225,
+        "R3": 300,
+        "R4": 1500,
+        "R5": 2250,
+        "R6": 3000,
+        "R7": 4000,
+        "R8": 6000,
+        "R9": 8000,
+        "R10": 10000,
+        "R11": 15000,
+        "R12": 20000,
+        "R13": 25000,
+        "R14": 37500
+      }
+    }
+  ]
+}

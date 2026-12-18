@@ -1,49 +1,41 @@
-# Scarlet Gambit Dataset（紅藤秘弈高難度策略與數據集）
+# silverpalace-scarlet-gambit
 
-《白銀之城》紅藤秘弈（Scarlet Gambit）高難度（IV–VIII）策略邏輯、道具字典、底層規則與點擊級決策數據集。
+《白銀之城》紅藤秘弈（Scarlet Gambit）繁體中文實機數據集、算分驗證工具與策略筆記。
 
-> 目前持續整理紅薔薇與各角色資料中，不需要會寫程式，歡迎同好直接開 **Issue** 一起補充道具效果、房間詞條或高難度心得！
+> 歡迎同好直接開 **Issue** 一起補充缺少的道具原文、房間詞條或通關心得（不需要會寫程式）。
 
-## 專案目標
+## 目前進度
 
-- 以系統化實戰迭代方式完成紅薔薇 I–VIII（後續擴充阿芙、勞倫），沉澱出**穩定大勝**的高難度策略邏輯與結構化數據集。
-
-## 核心原則
-
-1. **重視下限穩定**：優先墊高保底牌型下限（籌碼類情報員、雙料／煙熏拉格），降低對高方差大牌的依賴。
-2. **資料誠信**：只寫入實測或已記錄數據，缺失欄位一律標 `null` 或 `TBD`，不以推測填補；決策品質與結果分開標註。
-3. **腳本友善**：所有道具效果、房間詞條、決策規則皆採機器可讀的 JSON／JSONL 格式，方便後續研究或自動化參考。
+- **紅薔薇**：I–VIII 全通（8/8），I–IV 重打完成、V–VIII 持續補齊中。
+- **實機對拍**：已收錄難度 IV 實機 8 手單元測試（`tests/real_game_tests.json`），`tools/checksum.py` 全數零誤差通過。
 
 ## 目錄結構
 
 ```text
 silverpalace-scarlet-gambit/
-├── README.md
 ├── data/
-│   ├── items.json                 # 情報員／拉格／印章／消耗品完整字典
-│   ├── rules.json                 # 基礎牌型、牌庫與各廳房間詞條
-│   ├── runs/
-│   │   └── red_rose_summary.json  # 紅薔薇 I–VIII 戰績總表
-│   └── logs/                      # 點擊級原始 LOG（JSONL，每局一檔）
-│       └── .gitkeep
+│   ├── items.json                 # 知情者／拉格／火漆印章／消耗品實測字典
+│   ├── rules.json                 # 底層規則、花色與紅薔薇 I–VIII 目標曲線
+│   └── runs/red_rose_summary.json # 紅薔薇 I–VIII 戰績總表
+├── tools/
+│   ├── scorer.py                  # 決定性算分器（直讀 data/rules.json 與 items.json）
+│   ├── checksum.py                # 牌庫／情報／得分對拍腳本
+│   └── policy_v3_3.py             # 決定性策略參考實作
+├── tests/
+│   └── real_game_tests.json       # 8 手實機零誤差對拍測試集
 ├── schemas/
-│   └── click_log.schema.json      # 點擊級 LOG 欄位規格（v3.1）
-├── strategy/
-│   └── v3.1.md                    # 現行策略筆記與規則整理
-└── assets/
-    └── screenshots/               # 結算與繁體 UI 截圖
-        └── .gitkeep
+│   └── click_log.schema.json      # 決策紀錄欄位規格
+└── strategy/                      # 策略筆記（v3.1 / v3.2）
 ```
 
-## 整理進度與方向
+## 快速驗證
 
-- 持續累積紅薔薇各難度的實戰紀錄與道具資料，逐步補齊缺失欄位。
-- 情報並行帳本盡量保持校準差額為 `0`（若有異常會標記 `anomaly` 方便回查）。
+```bash
+python tools/checksum.py --run tests/real_game_tests.json
+python tools/policy_v3_3.py
+```
 
 ## 歡迎一起補充
 
-不需要會寫程式，如果你也在玩《白銀之城》紅藤秘弈，非常歡迎直接開 **Issue**（或提 PR）一起補齊資料：
-
-- **補道具字典**：回報 `data/items.json` 中標記為 `null` 的情報員／拉格／印章價格與完整效果文字。
-- **補房間詞條與規則**：分享紅薔薇 I–VIII（或阿芙、勞倫）各廳的房間效果、回合數或底層規則核對。
-- **分享通關思路或截圖**：高難度通關構築、關鍵手心得，或繁體介面道具／結算截圖都很歡迎！
+- 補齊 `data/items.json` 中標記為 `null` 的知情者價格與效果原文
+- 補齊紅薔薇 II / III / V / VI / VII 缺漏的逐輪目標曲線與詞條（或阿芙、勞倫資料）

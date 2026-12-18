@@ -1,1 +1,130 @@
-{"completed":"7/8","difficulties":[{"attempts":1,"difficulty":"I","note":"逐輪數據缺口","result":"通關"},{"attempts":1,"claim_cost_free_time":30,"common_hand":"三二互證","difficulty":"II","highest_hand":14859,"name":"公共休息室","result":"通關","rounds":"8/8"},{"attempts":1,"claim_cost_free_time":40,"difficulty":"III","result":"通關","rounds":"10/10"},{"attempt1":{"fail_round":"R12","score":7416,"target":14000},"attempt2":{"margin":"+1.9%","score":14260,"target":14000},"attempts":2,"claim_cost_free_time":75,"difficulty":"IV","name":"窺秘者沙龍","result":"通關","rounds":"12/12"},{"attempt1":{"fail_round":"R11","gap":1311,"highest_hand":17880,"target":12000},"attempt2":{"highest_hand":11124,"margin":"+16.8%","score":18688,"target":16000},"attempts":2,"claim_cost_free_time":75,"difficulty":"V","name":"圓桌小廳","result":"通關","rounds":"12/12"},{"attempts":4,"attempts_detail":[{"fail_round":"R11","gap":1832},{"fail_round":"R11","margin":"-25.9%","score":8895,"target":12000},{"fail_round":"R7","margin":"-44.4%","score":1945,"target":3500},{"highest_hand":10553,"result":"通關"}],"claim_cost_free_time":15,"difficulty":"VI","name":"絲絨耳室","result":"通關","rounds":"12/12"},{"attempts":1,"common_hand":"同族","difficulty":"VII","highest_hand":13680,"name":"燭照之台","result":"通關","rounds":"14/14"},{"attempt1":{"fail_round":"R13","highest_hand":11742,"margin":"-28%","score":18000,"target":25000},"attempt2":{"build":"跳躍連環主線","margins":{"R4":"+280%","R5":"+230%"},"status":"R5後商店暫停"},"attempts":2,"difficulty":"VIII","name":"紅藤深處","result":"進行中"}],"free_time_note":"自由時間僅領獎用，沒了仍可繼續打","opponent":"紅薔薇","version":"2026-12-18"}
+{
+  "completed": "8/8",
+  "difficulties": [
+    {
+      "attempts": 1,
+      "difficulty": "I",
+      "note": "逐輪數據缺口",
+      "result": "通關"
+    },
+    {
+      "attempts": 1,
+      "claim_cost_free_time": 30,
+      "common_hand": "三二互證",
+      "difficulty": "II",
+      "highest_hand": 14859,
+      "name": "公共休息室",
+      "result": "通關",
+      "rounds": "8/8"
+    },
+    {
+      "attempts": 1,
+      "claim_cost_free_time": 40,
+      "difficulty": "III",
+      "result": "通關",
+      "rounds": "10/10"
+    },
+    {
+      "attempt1": {
+        "fail_round": "R12",
+        "score": 7416,
+        "target": 14000
+      },
+      "attempt2": {
+        "margin": "+1.9%",
+        "score": 14260,
+        "target": 14000
+      },
+      "attempts": 2,
+      "claim_cost_free_time": 75,
+      "difficulty": "IV",
+      "name": "窺秘者沙龍",
+      "result": "通關",
+      "rounds": "12/12"
+    },
+    {
+      "attempt1": {
+        "fail_round": "R11",
+        "gap": 1311,
+        "highest_hand": 17880,
+        "target": 12000
+      },
+      "attempt2": {
+        "highest_hand": 11124,
+        "margin": "+16.8%",
+        "score": 18688,
+        "target": 16000
+      },
+      "attempts": 2,
+      "claim_cost_free_time": 75,
+      "difficulty": "V",
+      "name": "圓桌小廳",
+      "result": "通關",
+      "rounds": "12/12"
+    },
+    {
+      "attempts": 4,
+      "attempts_detail": [
+        {
+          "fail_round": "R11",
+          "gap": 1832
+        },
+        {
+          "fail_round": "R11",
+          "margin": "-25.9%",
+          "score": 8895,
+          "target": 12000
+        },
+        {
+          "fail_round": "R7",
+          "margin": "-44.4%",
+          "score": 1945,
+          "target": 3500
+        },
+        {
+          "highest_hand": 10553,
+          "result": "通關"
+        }
+      ],
+      "claim_cost_free_time": 15,
+      "difficulty": "VI",
+      "name": "絲絨耳室",
+      "result": "通關",
+      "rounds": "12/12"
+    },
+    {
+      "attempts": 1,
+      "common_hand": "同族",
+      "difficulty": "VII",
+      "highest_hand": 13680,
+      "name": "燭照之台",
+      "result": "通關",
+      "rounds": "14/14"
+    },
+    {
+      "attempt1": {
+        "fail_round": "R13",
+        "highest_hand": 11742,
+        "margin": "-28%",
+        "score": 18000,
+        "target": 25000
+      },
+      "attempt2": {
+        "build": "跳躍/流淌宿命/窮途宿命/順與從/親與愛宿命",
+        "score": 38415,
+        "target": 37500,
+        "margin": "+2.4%",
+        "highest_hand": 32379,
+        "result": "通關"
+      },
+      "attempts": 2,
+      "difficulty": "VIII",
+      "name": "紅藤深處",
+      "result": "通關"
+    }
+  ],
+  "free_time_note": "自由時間僅領獎用，沒了仍可繼續打",
+  "opponent": "紅薔薇",
+  "version": "2026-12-18",
+  "status_note": "紅薔薇 8/8 全通（VIII 第 2 次嘗試首次通關 38415/37500），I–IV 重打完成、V–VIII 採集中"
+}

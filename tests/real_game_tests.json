@@ -1,0 +1,201 @@
+{
+  "run_id": "2026-12-18_real_game_unit_tests_IV",
+  "rules_version": "2026-12-18-v4",
+  "source": "prediction-log-2026-12-18.md (10:23–10:48 難度 IV 實機已知陣容對拍集)",
+  "steps": [
+    {
+      "step_id": "IV_1023_R1_S1",
+      "round": 1,
+      "action": "play",
+      "note": "0 知情者，雙發 99+22 帶 A 踢腳；證明雙發 Lv1=40x2 且踢腳不計籌碼",
+      "scoring_cards": [
+        "9M",
+        "9R",
+        "2M",
+        "2S"
+      ],
+      "kickers": [
+        "AR"
+      ],
+      "hand_type": "雙發",
+      "hand_level": 1,
+      "informants": [],
+      "discards_left": 4,
+      "plays_left": 4,
+      "stacks": {},
+      "score_actual": 124,
+      "rule_followed": true,
+      "fail_cause": null
+    },
+    {
+      "step_id": "IV_1024_R1_S2",
+      "round": 1,
+      "action": "play",
+      "note": "0 知情者，雙發 JJ+66 (總分 268-124=144)；證明 J=10 籌碼",
+      "scoring_cards": [
+        "JM",
+        "JR",
+        "6M",
+        "6F"
+      ],
+      "kickers": [
+        "AM"
+      ],
+      "hand_type": "雙發",
+      "hand_level": 1,
+      "informants": [],
+      "discards_left": 4,
+      "plays_left": 3,
+      "stacks": {},
+      "score_actual": 144,
+      "rule_followed": true,
+      "fail_cause": null
+    },
+    {
+      "step_id": "IV_1027_R2_S1",
+      "round": 2,
+      "action": "play",
+      "note": "1 知情者親與愛(x2)，月亮同族 A/K/Q/10/5；證明同族 Lv1=50x6、親與愛 x2、A+K+Q=31",
+      "scoring_cards": [
+        "AM",
+        "KM",
+        "QM",
+        "10M",
+        "5M"
+      ],
+      "kickers": [],
+      "hand_type": "同族",
+      "hand_level": 1,
+      "informants": [
+        "親與愛"
+      ],
+      "discards_left": 4,
+      "plays_left": 4,
+      "stacks": {},
+      "score_actual": 1152,
+      "rule_followed": true,
+      "fail_cause": null
+    },
+    {
+      "step_id": "IV_1029_R3_S1",
+      "round": 3,
+      "action": "play",
+      "note": "1 知情者親與愛(x2)，羽毛同族 K/J/9/8/6；獨立證明 K=10 籌碼",
+      "scoring_cards": [
+        "KF",
+        "JF",
+        "9F",
+        "8F",
+        "6F"
+      ],
+      "kickers": [],
+      "hand_type": "同族",
+      "hand_level": 1,
+      "informants": [
+        "親與愛"
+      ],
+      "discards_left": 4,
+      "plays_left": 4,
+      "stacks": {},
+      "score_actual": 1116,
+      "rule_followed": true,
+      "fail_cause": null
+    },
+    {
+      "step_id": "IV_1031_R4_S1",
+      "round": 4,
+      "action": "play",
+      "note": "1 知情者親與愛(不觸發)，雙發 AA+33 帶 J 踢腳；獨立證明 A=11 籌碼（進而鎖定 Q=10）",
+      "scoring_cards": [
+        "AM",
+        "AS",
+        "3S",
+        "3F"
+      ],
+      "kickers": [
+        "JS"
+      ],
+      "hand_type": "雙發",
+      "hand_level": 1,
+      "informants": [
+        "親與愛"
+      ],
+      "discards_left": 4,
+      "plays_left": 4,
+      "stacks": {},
+      "score_actual": 136,
+      "rule_followed": true,
+      "fail_cause": null
+    },
+    {
+      "step_id": "IV_1032_R4_S2",
+      "round": 4,
+      "action": "play",
+      "note": "1 知情者親與愛(x2)，雪花同族 A/9/3/2/2（含重複 2S）",
+      "scoring_cards": [
+        "AS",
+        "9S",
+        "3S",
+        "2S",
+        "2S"
+      ],
+      "kickers": [],
+      "hand_type": "同族",
+      "hand_level": 1,
+      "informants": [
+        "親與愛"
+      ],
+      "discards_left": 4,
+      "plays_left": 3,
+      "stacks": {},
+      "score_actual": 924,
+      "rule_followed": true,
+      "fail_cause": null
+    },
+    {
+      "step_id": "IV_1033_R5_S1",
+      "round": 5,
+      "action": "play",
+      "note": "1 知情者親與愛(不觸發)，三二互證 444+33 Lv3 (110x12)；證明煙熏拉格 Lv3 零誤差",
+      "scoring_cards": [
+        "4M",
+        "4R",
+        "4S",
+        "3M",
+        "3F"
+      ],
+      "kickers": [],
+      "hand_type": "三二互證",
+      "hand_level": 3,
+      "informants": [
+        "親與愛"
+      ],
+      "discards_left": 4,
+      "plays_left": 4,
+      "stacks": {},
+      "score_actual": 1536,
+      "rule_followed": true,
+      "fail_cause": null
+    },
+    {
+      "step_id": "IV_1048_RETRY_R1_S2",
+      "round": 1,
+      "action": "play",
+      "note": "0 知情者，成對 AA；證明成對 Lv1=30x2",
+      "scoring_cards": [
+        "AR",
+        "AF"
+      ],
+      "kickers": [],
+      "hand_type": "成對",
+      "hand_level": 1,
+      "informants": [],
+      "discards_left": 0,
+      "plays_left": 3,
+      "stacks": {},
+      "score_actual": 104,
+      "rule_followed": true,
+      "fail_cause": null
+    }
+  ]
+}
