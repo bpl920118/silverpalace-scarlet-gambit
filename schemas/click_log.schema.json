@@ -98,6 +98,18 @@
           }
         },
         "score": { "type": ["integer", "null"] },
+        "plays_used": {
+          "type": ["integer", "null"],
+          "description": "本回合通關使用手數（主要穩定度指標）"
+        },
+        "avg_score_ratio": {
+          "type": ["number", "null"],
+          "description": "每手平均分佔目標分比例"
+        },
+        "floor_breach": {
+          "type": ["boolean", "null"],
+          "description": "是否為下限破口（剩餘出牌為 0 且壓線過關）"
+        },
         "outcome": { "type": ["string", "null"] }
       }
     },
