@@ -48,7 +48,7 @@
     "intel_before": { "type": ["integer", "null"] },
     "informants": {
       "type": ["array", "null"],
-      "description": "當前持有情報員清單，嚴格依左到右觸發順序排列",
+      "description": "當前持有知情者清單，嚴格依左到右觸發順序排列",
       "items": { "type": "string" }
     },
     "lager_levels": {
@@ -78,7 +78,7 @@
     "state_after": { "type": ["object", "null"] },
     "result": {
       "type": ["object", "null"],
-      "description": "出牌結算拆解（籌碼、倍率、各情報員實際貢獻）",
+      "description": "出牌結算拆解（籌碼、倍率、各知情者實際貢獻）",
       "properties": {
         "hand_type": { "type": ["string", "null"] },
         "cards": { "type": ["array", "null"], "items": { "type": "string" } },

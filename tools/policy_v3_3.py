@@ -32,7 +32,7 @@ LAGER_TO_HAND = {
     "琥珀拉格": "成對",
     "完美拉格": "族中秘聞",
     "四彩拉格": "四家族",
-    "孤獨拉格": "散逸",
+    "孤獨拉格": "散證",
 }
 
 BENCHMARK_HANDS = {
@@ -107,7 +107,7 @@ def classify_play(cards: list[dict], allow_gap_straight: bool = False):
             scored = True
         else:
             kk.append(c)
-    return "散逸", sc, kk
+    return "散證", sc, kk
 
 
 def select_best_play(
@@ -245,7 +245,7 @@ def decide_shop_action(
             if target_hand not in invested_lagers and len(invested_lagers) >= 2:
                 decisions.append({"item": name, "action": "reject", "reason": "lager_cap_2_reached"})
                 continue
-            if target_hand in ("散逸", "四家族", "族中秘聞"):
+            if target_hand in ("散證", "四家族", "族中秘聞"):
                 decisions.append({"item": name, "action": "reject", "reason": "low_floor_lager"})
                 continue
             decisions.append({"item": name, "action": "buy", "priority": 2, "price": price, "reason": f"lager_{target_hand}"})
@@ -355,3 +355,6 @@ if __name__ == "__main__":
     print("SHOP:", json.dumps(shop["decision"], ensure_ascii=False))
     sl = check_r5_stop_loss(5, ["血薔之冠"], {"雙發": 1}, [0, 0], validation_mode=True)
     print("R5 STOP LOSS:", json.dumps(sl, ensure_ascii=False))
+    hc = select_best_play(["AR", "KF", "9S", "6M", "2R"], {"散證": 1}, [], discards_left=0, plays_left=1)
+    assert hc is not None and hc["hand_type"] == "散證", f"High card play failed: {hc}"
+    print("HIGH CARD:", json.dumps(hc, ensure_ascii=False))

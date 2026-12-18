@@ -17,6 +17,7 @@ def load_json(name: str):
     candidates = [
         BASE / name,
         BASE / "data" / name,
+        BASE.parent / "data" / name,
         pathlib.Path.cwd() / name,
         pathlib.Path.cwd() / "data" / name,
         BASE / f"{stem}_v4.json",
@@ -117,9 +118,9 @@ def parse_card(s: str):
         "suit": suit,
         "chips": chips,
         "face": rank in ("J", "Q", "K"),
-        "num_odd": rank in ("3", "5", "7", "9"),
+        "num_odd": rank in ("A", "3", "5", "7", "9"),
         "num_even": rank in ("2", "4", "6", "8", "10"),
-        "parity_ambiguous": rank in ("A", "J", "Q", "K"),
+        "parity_ambiguous": rank in ("J", "Q", "K"),
     }
 
 
@@ -147,7 +148,7 @@ def _suit_crown(suit_code: str):
 
 def _odd_crown(ctx):
     cnt = sum(1 for x in ctx["cards"] if x["num_odd"])
-    warns = []
+    warns = ["UNCONFIRMED_CONFLICT(奇巧之冠): 12:22 抄錄記 +2 可信度 vs 13:19/cards.json 記 +31 傳聞，待實機核對"]
     amb = [x["raw"] for x in ctx["cards"] if x["parity_ambiguous"]]
     if amb:
         warns.append(f"UNCONFIRMED_PARITY(奇巧之冠): {amb} not counted until in-game parity verified")

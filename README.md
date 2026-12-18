@@ -38,4 +38,4 @@ python tools/policy_v3_3.py
 ## 歡迎一起補充
 
 - 補齊 `data/items.json` 中標記為 `null` 的知情者價格與效果原文
-- 補齊紅薔薇 II / III / V / VI / VII 缺漏的逐輪目標曲線與詞條（或阿芙、勞倫資料）
+- 補齊紅薔薇 II / III / VII 缺漏的逐輪目標曲線與詞條（或阿芙、勞倫資料）
