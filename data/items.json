@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18-v4",
+  "version": "2026-12-30-v5",
   "note": "實測記錄，缺失標 null，不推測填補。衝突項已標註 conflict 待畫面核對。價格為情報，VI/VIII 房間效果可能漲價。",
   "consumables": [
     {
@@ -69,9 +69,7 @@
       "name": "奇巧之冠",
       "price": 6,
       "effect": "奇數傳聞（A、9、7、5、3）計分時+31傳聞",
-      "note": "VI 實測 6 費",
-      "needs_verification": true,
-      "verify_note": "衝突待實機核對：12:22 抄錄記「每張奇數點數 +2 可信度（4費）」，13:19 與 silverpalace-auto 記「奇數傳聞（A、9、7、5、3）+31 傳聞（4費）」"
+      "note": "VI 實測 6 費"
     },
     {
       "name": "奇數至上",
@@ -206,13 +204,6 @@
       "rarity": "稀有"
     },
     {
-      "name": "威懾",
-      "price": 5,
-      "effect": null,
-      "needs_verification": true,
-      "verify_note": "缺價格或效果原文，待實機補齊"
-    },
-    {
       "name": "節儉",
       "price": 7,
       "effect": "每剩餘棄牌成長+25傳聞"
@@ -342,6 +333,13 @@
       "price": 5,
       "rarity": "普通",
       "effect": "若在一次棄牌中捨棄2張以上的印記傳聞，獲得5則秘密線索"
+    },
+    {
+      "name": "職業酒客",
+      "price": 6,
+      "effect": null,
+      "needs_verification": true,
+      "verify_note": "缺效果原文，待實機補齊"
     }
   ],
   "lagers": [
@@ -507,6 +505,11 @@
       "name": "升格",
       "price": 3,
       "effect": "為1張選定傳聞添加升格印記（可信度×1.5，計分後摧毀）"
+    },
+    {
+      "name": "威懾",
+      "price": 5,
+      "effect": "為單張傳聞添加恐懼效果"
     }
   ]
 }

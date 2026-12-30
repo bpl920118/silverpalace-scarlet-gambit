@@ -148,7 +148,7 @@ def _suit_crown(suit_code: str):
 
 def _odd_crown(ctx):
     cnt = sum(1 for x in ctx["cards"] if x["num_odd"])
-    warns = ["UNCONFIRMED_CONFLICT(奇巧之冠): 12:22 抄錄記 +2 可信度 vs 13:19/cards.json 記 +31 傳聞，待實機核對"]
+    warns = []
     amb = [x["raw"] for x in ctx["cards"] if x["parity_ambiguous"]]
     if amb:
         warns.append(f"UNCONFIRMED_PARITY(奇巧之冠): {amb} not counted until in-game parity verified")

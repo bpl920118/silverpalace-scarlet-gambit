@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18-v4",
+  "version": "2026-12-30-v5",
   "base_rules": {
     "card_chips": {
       "A": 11,
@@ -62,7 +62,8 @@
     "income_per_round": "4-8 (依廳別 -1 與剩餘出牌數)",
     "reroll_cost_start": 4,
     "reroll_cost_step": "+1 per reroll in same shop (observed 4->5)",
-    "interest": "實機 IV 全程未觸發利息（情報無法累積或機制未啟用）"
+    "interest": false,
+    "interest_note": "實機 VIII R1–R4 離店餘額 10/9/17 時皆未觸發額外利息，維持 interest: false"
   },
   "stability_metric": {
     "primary": [
@@ -101,7 +102,7 @@
     {
       "difficulty": "II",
       "name": "公共休息室",
-      "effect": null,
+      "effect": "無房間效果",
       "rounds": 8,
       "target_curve": {
         "R1": 150,
@@ -126,8 +127,8 @@
     },
     {
       "difficulty": "IV",
-      "name": "窺秘者沙龍",
-      "effect": "紅藤盡頭（每兩回合比最大點數傳聞，勝者 +1 出牌）、戰勝窺秘者後獲得的秘密線索-1",
+      "name": "競秘者沙龍",
+      "effect": "紅藤盡頭（每兩回合比最大點數傳聞，勝者 +1 出牌）、戰勝競秘者後獲得的秘密線索-1",
       "rounds": 12,
       "target_curve": {
         "R1": 150,
@@ -169,7 +170,7 @@
     {
       "difficulty": "VI",
       "name": "絲絨耳室",
-      "effect": "宿命知情者無法賣出/摧毀、情報價格提高、秘密線索-1",
+      "effect": "宿命知情者機率提升、情報價值提高、勝利線索-1",
       "rounds": 12,
       "target_curve": {
         "R1": 150,
@@ -193,7 +194,7 @@
       "difficulty": "VII",
       "name": "燭照之台",
       "discards": 3,
-      "effect": null,
+      "effect": "棄牌-1、宿命機率提升、情報價值提高、勝利線索-1",
       "rounds": 14,
       "target_curve": {
         "R1": 150,
@@ -203,16 +204,20 @@
         "R5": 1650,
         "R6": 2200,
         "R7": 3500,
-        "R8": 5250
-      },
-      "needs_verification": true,
-      "verify_note": "缺完整逐輪目標曲線，待實機補齊"
+        "R8": 5250,
+        "R9": 7000,
+        "R10": 8000,
+        "R11": 12000,
+        "R12": 16000,
+        "R13": 20000,
+        "R14": 30000
+      }
     },
     {
       "difficulty": "VIII",
       "name": "紅藤深處",
       "discards": 3,
-      "effect": "紅藤盡頭（每兩回合比最大點數傳聞，勝者 +1 出牌）、秘密線索-1、詛咒之種（首場 3 回合內未完成對手 +50000）、價格調整 0%",
+      "effect": "情報價值進一步提高、棄牌-1、宿命機率進一步提升、勝利線索-1、紅藤盡頭、詛咒之種",
       "rounds": 14,
       "target_curve": {
         "R1": 150,
